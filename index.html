@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Dil Koçu</title>
+  <meta name="description" content="Çocukların dil edinme yolunu aralıklı tekrar bilimiyle birleştiren, cümle temelli İngilizce koçu.">
+  <meta name="theme-color" content="#0b1220" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f4f6fb" media="(prefers-color-scheme: light)">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <a class="brand" href="#/" aria-label="Dil Koçu ana sayfa">
+        <img src="icons/icon.svg" alt="" width="28" height="28">
+        <span>Dil Koçu</span>
+      </a>
+      <div class="topbar-right">
+        <span id="streak" class="chip" title="Günlük seri">🔥 0</span>
+      </div>
+    </header>
+
+    <main id="view" class="view" tabindex="-1" aria-live="polite"></main>
+
+    <nav class="tabbar" aria-label="Ana menü">
+      <a href="#/" data-tab="home"><span aria-hidden="true">🏠</span>Bugün</a>
+      <a href="#/uniteler" data-tab="uniteler"><span aria-hidden="true">📚</span>Üniteler</a>
+      <a href="#/dinle" data-tab="dinle"><span aria-hidden="true">🎧</span>Dinle</a>
+      <a href="#/ilerleme" data-tab="ilerleme"><span aria-hidden="true">📈</span>İlerleme</a>
+      <a href="#/ayarlar" data-tab="ayarlar"><span aria-hidden="true">⚙️</span>Ayarlar</a>
+    </nav>
+  </div>
+
+  <div id="sheet-backdrop" class="sheet-backdrop" hidden data-act="closeSheet"></div>
+  <section id="sheet" class="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="sheet-title"></section>
+  <div id="toast" class="toast" role="status" hidden></div>
+
+  <noscript><p class="noscript">Dil Koçu'nun çalışması için JavaScript gerekli.</p></noscript>
+
+  <script src="data/en.js"></script>
+  <script src="data/en-sozluk.js"></script>
+  <script src="js/text.js"></script>
+  <script src="js/fsrs.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/speech.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

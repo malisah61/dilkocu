@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Dil Koçu">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2f6fec"/>
+      <stop offset="1" stop-color="#6a4ce2"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <g transform="translate(0 30)">
+    <!-- konuşma balonu: dinle → anla → konuş -->
+    <path d="M118 150c0-30.9 25.1-56 56-56h164c30.9 0 56 25.1 56 56v122c0 30.9-25.1 56-56 56H240l-64 54c-9 7.6-22.7 1.2-22.7-10.6V328h-1.3c-18.8 0-34-15.2-34-34V150z" fill="#ffffff"/>
+    <circle cx="196" cy="212" r="18" fill="#2f6fec"/>
+    <path d="M240 170c15 11 24 26 24 42s-9 31-24 42" fill="none" stroke="#2f6fec" stroke-width="18" stroke-linecap="round"/>
+    <path d="M282 140c24 18 39 43 39 72s-15 54-39 72" fill="none" stroke="#6a4ce2" stroke-width="18" stroke-linecap="round"/>
+  </g>
+</svg>
